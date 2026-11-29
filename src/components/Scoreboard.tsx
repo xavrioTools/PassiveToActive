@@ -1,6 +1,7 @@
 import React from 'react';
 import { VoiceMetrics } from '../types/voice';
 import { Gauge, Zap, Clock, BookOpen, CheckCircle, AlertTriangle } from 'lucide-react';
+import ResponsiveBannerSlot from './adstera/ResponsiveBannerSlot';
 
 interface ScoreboardProps {
   metrics: VoiceMetrics;
@@ -44,6 +45,9 @@ export const Scoreboard: React.FC<ScoreboardProps> = ({ metrics }) => {
   const paceDetails = getPaceDetails();
 
   return (
+    <>
+    {/* Adstera ResponsiveBannerSlot*/}
+    <ResponsiveBannerSlot/>
     <section aria-label="Readability and Voice Metrics" className="w-full">
       <div className="rounded-xl border transition-colors duration-200 bg-[#FDFBF7] dark:bg-[#1A1A20] border-amber-900/10 dark:border-amber-500/20 shadow-xs p-5 md:p-6">
         <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6">
@@ -167,5 +171,6 @@ export const Scoreboard: React.FC<ScoreboardProps> = ({ metrics }) => {
         </div>
       </div>
     </section>
+    </>
   );
 };

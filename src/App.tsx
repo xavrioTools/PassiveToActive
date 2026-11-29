@@ -12,6 +12,7 @@ import {
 } from './utils/passiveVoiceEngine';
 import { PassiveSentenceMatch, TextAnalysisResult } from './types/voice';
 import { Sparkles, ArrowRight, BookOpen, Layers, CheckCircle2 } from 'lucide-react';
+import AdsterraNativeBanner from './components/adstera/AdsterraNativeBanner';
 
 export function App() {
   // Theme state: Golden Hour (Day) vs Amber Sunset (Dark)
@@ -168,6 +169,9 @@ export function App() {
             ))}
           </div>
         </section>
+
+{/* Adsterra NativeBanner  */}
+<AdsterraNativeBanner/>
 
         {/* 2. Dual-Workspace Interactive Component (Left: Input Canvas, Right: Active Output Workspace) */}
         <DualWorkspace

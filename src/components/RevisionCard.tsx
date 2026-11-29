@@ -59,6 +59,7 @@ export const RevisionCard: React.FC<RevisionCardProps> = ({
   };
 
   return (
+    <>
     <div
       role="dialog"
       aria-labelledby="revision-title"
@@ -203,5 +204,6 @@ export const RevisionCard: React.FC<RevisionCardProps> = ({
         </div>
       </div>
     </div>
+    </>
   );
 };

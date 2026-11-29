@@ -98,6 +98,7 @@ export const DualWorkspace: React.FC<DualWorkspaceProps> = ({
   };
 
   return (
+    <>
     <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
       {/* ================= LEFT PANEL: INPUT CANVAS ================= */}
       <div className="flex flex-col rounded-xl border transition-colors duration-200 bg-[#FDFBF7] dark:bg-[#1A1A20] border-amber-900/10 dark:border-amber-500/20 shadow-xs overflow-hidden">
@@ -408,5 +409,6 @@ export const DualWorkspace: React.FC<DualWorkspaceProps> = ({
         </div>
       </div>
     </div>
+    </>
   );
 };

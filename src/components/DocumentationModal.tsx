@@ -1,5 +1,8 @@
 import React from 'react';
 import { X, Check, AlertTriangle, BookOpen, Sparkles, ArrowRight } from 'lucide-react';
+import ResponsiveBannerSlot from './adstera/ResponsiveBannerSlot';
+import AdsterraNativeBanner from './adstera/AdsterraNativeBanner';
+
 
 interface DocumentationModalProps {
   isOpen: boolean;
@@ -39,6 +42,9 @@ export const DocumentationModal: React.FC<DocumentationModalProps> = ({ isOpen, 
             <X className="w-5 h-5" />
           </button>
         </div>
+
+{/* Adstera ResponsiveBannerSlot */}
+<ResponsiveBannerSlot/>
 
         {/* Core Principles */}
         <div className="space-y-4 text-xs leading-relaxed">
